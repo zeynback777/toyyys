@@ -1,0 +1,468 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+     font-family: "Open Sans", sans-serif;
+}
+body{
+    background-color: rgb(237, 240, 242);
+}
+
+.top{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 32px;
+    background-color: #A5C926;
+    color: white;
+}
+.call{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 10px;
+}
+.icon{
+    display: flex;
+    align-items: center;
+    font-size: 10px;
+}
+.bottom{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 72px;
+  
+}
+.nav_item, .icons_two{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  
+}
+.nav_item a{
+    color: black;
+    font-size: 13px;
+}
+.zero{
+    padding: 4px;
+   background-color: #A5C926;
+   border-radius: 7px;
+   color: white;
+}
+.head_back{
+    background: url(back.jpg) no-repeat center/cover;
+    height: 640px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    width: 570px;
+    height: 308px;
+    border-radius: 16px;
+    background-color: white;
+    box-shadow: 3px 3px 4px 3px rgb(54, 54, 54);
+}
+.box p{
+    color: #A5C926;
+    font-size: 13px;
+    text-align: center;
+    padding-top: 50px;
+
+}
+.box h1{
+    padding-top:15px ;
+    text-align: center;
+    font-family: "Varela Round", sans-serif;
+}
+.btn{
+  background-color: #A5C926;
+  width: 152px;
+  height: 48px;
+  border-radius: 24px;
+  border: 1px solid #A5C926;
+  color: white;
+  margin-left: 200px;
+  margin-top: 30px;
+}
+.dady{
+ margin-top: 200px;
+ display: flex;
+ justify-content: space-evenly;
+ position: relative;
+}
+.box1{
+
+    width: 570px;
+    height: 188px;
+    background-color: #FFC12C;
+    border-radius: 16px;
+    border: 1px solid #FFC12C;
+}
+.box2{
+        width: 570px;
+    height: 188px;
+    background-color:#FB416B ;
+    border-radius: 16px;
+    border: 1px solid #FB416B;
+}
+.box1 p{
+    position: absolute;
+    color: white;
+    text-align: center;
+    font-size: 28px;
+    padding-left: 250px;
+    top: 60px;
+}
+.box2 p{
+    position: absolute;
+    color: white;
+    text-align: center;
+    font-size: 28px;
+    padding-left: 100px;
+    top: 60px;
+}
+.btn2{
+    width: 112px;
+    height: 40px;
+    background-color: white;
+    border: 1px solid white;
+    border-radius: 20px;
+    align-items: center;
+    position: absolute;
+    top: 130px;
+    left: 290px;
+    color: black;
+}
+.btn3{
+    width: 112px;
+    height: 40px;
+    background-color: white;
+    border: 1px solid white;
+    border-radius: 20px;
+    align-items: center;
+    position: absolute;
+    top: 130px;
+    right: 330px;
+    color: black;
+}
+
+.ayu{
+    position: absolute;
+    bottom: 50px;
+}
+.gul{
+     position: absolute;
+    bottom: 50px;
+    right: 100px;
+}
+.photo{
+    margin-top: 120px;
+    margin-bottom: 90px;
+}
+.tentwo{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    position: relative;
+    margin-top: 80px;
+}
+.tentwo p{
+    position: relative;
+   top: 250px;
+   text-align: center;
+   
+}
+.ten {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    position: relative;
+    margin-bottom: 200px;
+}
+
+.ten  p{
+   position: relative;
+   top: 250px;
+   text-align: center;
+   margin-top: 30px;
+}
+.one{
+width: 270px;
+height: 328px;
+background-color: white;
+border-radius: 15px;
+border: 1px solid white;
+box-shadow: 2px 2px 2px 2px rgb(132, 125, 125);
+}
+.two{
+width: 270px;
+height: 328px;
+background-color: white;
+border-radius: 15px;
+border: 1px solid white;
+box-shadow: 2px 2px 2px 2px rgb(132, 125, 125);
+
+}
+.three{
+width: 270px;
+height: 328px;
+background-color: white;
+border-radius: 15px;
+border: 1px solid white;
+box-shadow: 2px 2px 2px 2px rgb(132, 125, 125);
+}
+.four{
+width: 270px;
+height: 328px;
+background-color: white;
+border-radius: 15px;
+border: 1px solid white;
+box-shadow: 2px 2px 2px 2px rgb(132, 125, 125);
+}
+.tentwo img{
+    display: flex;
+    align-items: center;
+    position: relative;
+    left: 30px;
+}
+.ten img {
+    display: flex;
+    align-items: center;
+    position: relative;
+    left: 30px;
+}
+.btn4{
+   margin-top: 13px;
+background-color: #A5C926;
+border: 1px solid #a5c926;
+border-radius: 50px;
+width: 92px;
+color: white;
+height: 24px;
+position: relative;
+top: 250px;
+left: 90px;
+}
+.photo2{
+    margin-top: 90px;
+}
+
+.orta{
+     background: url(f028f30493aba5284d7903d33dc58b53c9ce5489.jpg) no-repeat center/cover;
+    height: 640px;
+    align-items: center;
+    margin-top: 140px;
+    
+}
+.orta2{
+    
+    padding-top: 100px;
+    
+}
+
+.pi{
+    color: white;
+    font-size: 13px;
+    text-align: center;
+}
+.orta h2{
+    font-size: 36px;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+}
+.lala{
+    font-size: 14px;
+    color: white;
+    text-align: center;
+    padding-top: 40px;
+}
+.ush{
+    background-color: #A5C926;
+    width: 64px;
+    height: 64px;
+    border: 1px solid #A5C926;
+    position: relative;
+    left: 600px;
+    top: 40px;
+}
+.jasl{
+    font-size: 13px;
+    color: #A5C926;
+    margin-top: 150px;
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+.sozder p{
+    text-align: center;
+    font-size: 31px;
+    font-family: "Varela Round", sans-serif;
+    
+}
+.bok{
+    width: 70px;
+    height: 2px;
+    background-color: #A5C926;
+    position: relative;
+    bottom: 80px;
+    right: 440px;
+    
+}
+.jigi{
+    width: 500px;
+    height: 264px;
+    padding-left: 60px;
+}
+.ava{
+    font-size: 31px   ;
+    padding-bottom: 40px;
+}
+.book{
+font-size: 14px;
+color: rgb(96, 93, 93)
+font-family: "Varela Round", sans-serif;
+
+}
+
+
+
+.image{
+    padding-top: 50px;
+    border-radius: 30px;
+    
+}
+
+.container{
+    display: flex;
+    gap: 150px;
+    align-items: center;
+
+}
+.get{
+background-color: #A5C926;
+border: 1px solid #a5c926;
+border-radius: 50px;
+width: 145px;
+color: white;
+height: 48px;
+position: relative;
+top: 60px;
+font-size: 14px;
+}
+.tortburysh{
+    width: 1150px;
+    height: 173px;
+    background-color: #FFFFFF;
+    box-shadow: 0px 2px 0px 0px grey;
+    margin-top: 120px;
+    margin-left: 50px;
+    border-radius: 10px;
+    border: 1px solid #FFFFFF;
+    display: flex;
+    justify-content:center;
+    
+}
+.sub{
+    color: black;
+    
+    position: relative;
+    right: 40px;
+    top: 70px;
+}
+.juz{
+    color: #A5C926;
+     
+}
+.telegram{
+    width: 63px;
+    height: 63px;
+    background-color: #A5C926;
+    color: white;
+    text-align: center;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.aq{
+  width: 376px;
+  height: 47px;
+  background-color: #F8F8F8;
+  border: 2px solid #E5E5E5;
+  border-radius: 50px;
+  position: relative;
+  left: 130px;
+  top: 60px;
+  bottom: 25px;
+}
+.green{
+
+    width: 121px;
+    height: 47px;
+    background-color: #A5C926;
+    border: 1px solid #A5C926;
+    border-radius: 50px;
+    position: relative;
+    left: 150px;
+    top: 60px;
+    bottom: 25px;
+}
+.suret{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+}
+
+.jojo{
+    width: 172px;
+    height: 172px;
+
+}
+.were{
+    font-size: 31px;
+    color: black;
+    text-align: center;
+    padding-bottom: 46px;
+}
+.btn8{
+    width: 173px;
+    height: 48px;
+    background-color: #A5C926;
+    border: 1px solid #A5C926;
+    border-radius: 50px;
+    position: relative;
+    left: 550px;
+    top: 60px;
+    bottom: 220px;
+    color: white;
+    
+}
+footer{
+    margin-top: 150px;
+    width: 1300px;
+    height: 300px;
+    background-color: #A5C926;
+    
+}
+.h1{
+    color: white;
+    padding-left: 40px;
+    font-size: 21px;
+}
+.lilar{
+    color: white;
+
+}
+.home{
+    color: white;
+    
+    display: flex;
+    justify-content: center;
+    gap: 10px   ;
+    align-items: center;
+}
